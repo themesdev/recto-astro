@@ -101,6 +101,13 @@ Sanity's free plan is enough. It takes about ten minutes.
    This uploads the demo photos and writes the Site document, three pages and eight posts. Running it again
    replaces them and touches nothing else. Afterwards, remove `SANITY_API_WRITE_TOKEN` from `frontend/.env.local`,
    because the site never needs it.
+
+   Did you import the demo content with a version before 1.0.1? Those documents have a dot in their id (`page.home`),
+   and Sanity shows such a document only to someone signed in, so the site can't read them. Run `pnpm seed` again: it
+   adds the documents under new ids (`page-home`), replaces the Site document with the demo one, and lists the old
+   documents that are left. Copy over what you changed in those, then delete them in the Studio; when Sanity says that
+   another document refers to one, delete that other one first. Keep a copy before you start: `npx sanity dataset export
+   production`, in `studio/`. Documents you made in the Studio yourself have an id without a dot and are fine.
 5. **CORS.** In the project, go to *API › CORS origins* and add `http://localhost:3333` with *Allow credentials*. This
    is the Studio on your computer.
 6. **Run both:**

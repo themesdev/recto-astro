@@ -1,6 +1,6 @@
 {
   "name": "recto-astro-frontend",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "type": "module",
   "description": "Recto, the website: an Astro blog that reads its posts and pages from Sanity.",

@@ -1,6 +1,12 @@
 # Changelog
 
-## 1.0.0 (unreleased)
+## 1.0.1 (2026-12-26)
+
+- **Demo content the site can read.** The demo documents had a dot in their id (`page.home`), and Sanity shows such a
+  document only to someone signed in. They now have a hyphen (`page-home`). Imported the demo content before? See README
+  › Set up Sanity. To upgrade, copy `frontend/seed/` and `frontend/scripts/seed.mjs`.
+
+## 1.0.0 (2026-11-23)
 
 First release: the Astro edition of Recto, a blog for Astro and Sanity. The same pages and Studio as the Next.js
 edition (1.0.0), so the same dataset works with both, in a design of its own: Geist everywhere (Geist Mono for code),
