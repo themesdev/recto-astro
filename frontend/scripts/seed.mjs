@@ -51,3 +51,13 @@ const tx = client.transaction();
 for (const d of [...documents].sort((a, b) => order(a) - order(b))) tx.createOrReplace(swap(d));
 await tx.commit({ visibility: 'sync' });
 console.log(`seed: ${documents.length} documents and ${assets.length} images in ${projectId}/${dataset}. Open the Studio (pnpm dev:studio) to edit them.`);
+
+// 4. Versions before 1.0.1 wrote ids with a dot (page.home). Sanity shows those only to someone signed in, so the site never
+//    had them. They are still in the dataset beside the new ones: name them, and leave them for you to delete.
+const now = new Set(documents.map((d) => d._id));
+const all = await client.fetch('*[_type in $types]._id', { types: [...new Set(documents.map((d) => d._type))] }, { perspective: 'raw' });
+const old = all.filter((id) => {
+  const bare = id.replace(/^drafts\./, '');
+  return bare.includes('.') && now.has(bare.replaceAll('.', '-'));
+});
+if (old.length) console.log(`seed: ${old.length} documents from an earlier version are still there, and the site can't show them:\n  ${old.join('\n  ')}\nCopy over what you changed in them, then delete them in the Studio (README › Set up Sanity).`);

@@ -1,6 +1,6 @@
 {
   "name": "recto-astro",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "type": "module",
   "description": "Recto, the Astro edition: a free blog template for Astro and Sanity, by themes.dev. Editorial type, a dark mode, visual editing and demo content.",

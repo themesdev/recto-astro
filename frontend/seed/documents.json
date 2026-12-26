@@ -146,7 +146,7 @@
   }
  },
  {
-  "_id": "page.home",
+  "_id": "page-home",
   "_type": "page",
   "title": "Low Season: a journal about making things slowly",
   "slug": {
@@ -236,7 +236,7 @@
   ]
  },
  {
-  "_id": "page.blog",
+  "_id": "page-blog",
   "_type": "page",
   "title": "Essays",
   "slug": {
@@ -275,7 +275,7 @@
   ]
  },
  {
-  "_id": "page.about",
+  "_id": "page-about",
   "_type": "page",
   "title": "About",
   "slug": {
@@ -391,7 +391,7 @@
   ]
  },
  {
-  "_id": "post.fixing-the-same-chair-three-times",
+  "_id": "post-fixing-the-same-chair-three-times",
   "_type": "post",
   "title": "Fixing the same chair three times",
   "slug": {
@@ -686,7 +686,7 @@
   ]
  },
  {
-  "_id": "post.a-field-guide-to-naming-things",
+  "_id": "post-a-field-guide-to-naming-things",
   "_type": "post",
   "title": "A field guide to naming things",
   "slug": {
@@ -983,7 +983,7 @@
   ]
  },
  {
-  "_id": "post.the-case-for-a-slower-inbox",
+  "_id": "post-the-case-for-a-slower-inbox",
   "_type": "post",
   "title": "The case for a slower inbox",
   "slug": {
@@ -1273,7 +1273,7 @@
   ]
  },
  {
-  "_id": "post.what-a-paper-notebook-knows",
+  "_id": "post-what-a-paper-notebook-knows",
   "_type": "post",
   "title": "What a paper notebook knows",
   "slug": {
@@ -1477,7 +1477,7 @@
   ]
  },
  {
-  "_id": "post.writing-a-changelog-people-read",
+  "_id": "post-writing-a-changelog-people-read",
   "_type": "post",
   "title": "Writing a changelog people read",
   "slug": {
@@ -1759,7 +1759,7 @@
   ]
  },
  {
-  "_id": "post.the-studio-in-winter-light",
+  "_id": "post-the-studio-in-winter-light",
   "_type": "post",
   "title": "The studio in winter light",
   "slug": {
@@ -1949,7 +1949,7 @@
   ]
  },
  {
-  "_id": "post.why-we-stopped-keeping-a-roadmap",
+  "_id": "post-why-we-stopped-keeping-a-roadmap",
   "_type": "post",
   "title": "Why we stopped keeping a roadmap",
   "slug": {
@@ -2169,7 +2169,7 @@
   ]
  },
  {
-  "_id": "post.sharpening-a-ten-minute-habit",
+  "_id": "post-sharpening-a-ten-minute-habit",
   "_type": "post",
   "title": "Sharpening, a ten-minute habit",
   "slug": {
